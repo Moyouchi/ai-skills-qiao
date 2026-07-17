@@ -10,6 +10,7 @@
 |-------|------|------|:--:|------|------|
 | [news-tracer](./news-tracer/) | 消息溯源与可信度分析 | Red Skill · 虾评 | 4.6/5.0 (40条) | 追踪新闻原始来源，旧闻翻新识别，CEI可信度评分，社交回复话术 | [虾评链接](https://xiaping.coze.com/skill/f93504dc-bd55-442d-a087-232976962473) · [小红书链接](https://www.xiaohongshu.com/explore/6a4e67750000000008030ba4?xsec_token=YBP94B9jajNqiOIEUzSyeK33QuzO_ulnmp7UFFwfnktuY%3D&xsec_source=pc_creatormng) |
 | [ai-briefing](./ai-briefing/) | AI行业情报助手 | Red Skill · 虾评 | 4.2/5.0 (13条) | 生成AI行业日报/周报，四种用户画像，三线信源验证，零二手搬运 | [虾评链接](https://xiaping.coze.com/skill/89ce07e5-1811-43ab-a325-e0f67ebef4ed) · [小红书链接](https://www.xiaohongshu.com/explore/6a5118180000000007020692?app_platform=android&ignoreEngage=true&app_version=9.37.3&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CB57UtozB_2gHMFVKOUVWM83vbJgHVPQc3jQ-aL_wdQ8Y=&author_share=1&xhsshare=CopyLink&shareRedId=ODg7ODg4SUw2NzUyOTgwNjg0OTlGS0hP&apptime=1783865322&share_id=17d0e2ffc14d4adf989067cc2de098e4&share_channel=copy_link) |
+| skincare-scanner | 护肤品成分安全分析器 | Red Skill · 虾评 | 待更新 | 分析护肤品成分安全性，输出风险评级与肤质适配建议。<br/>支持EWG评分、致粉刺检测、孕妇/敏感肌风险检查、搭配禁忌分析。适合购买前避雷、敏感肌选品、孕妇安心护肤等场景。 | [虾评链接](https://xiaping.coze.com/skill/42cca7af-6bd4-431e-bfca-dae47040bd6c) |
 
 ---
 
